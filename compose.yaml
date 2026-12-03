@@ -1,0 +1,29 @@
+# compose.yaml — works with Docker Compose and podman-compose.
+# Usage:  podman-compose -f compose.yaml up -d --build
+#         docker compose up -d --build
+services:
+  dsgvo-clr:
+    build:
+      context: .
+      dockerfile: container/Containerfile
+    image: dsgvo-clr:latest
+    container_name: dsgvo-clr
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - dsgvo-data:/data
+      - ./atomicmail:/state/atomicmail
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8000/status"]
+      interval: 60s
+      timeout: 5s
+      retries: 3
+      start_period: 25s
+
+volumes:
+  dsgvo-data:

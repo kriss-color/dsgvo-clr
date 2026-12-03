@@ -1,0 +1,146 @@
+{
+  "dach": [
+    {
+      "name": "KSV1870",
+      "email": "ksv1870.datenschutzbeauftragter@ksv.at",
+      "website": "https://www.ksv.at",
+      "note": "Austria credit bureau"
+    },
+    {
+      "name": "CRIF Austria",
+      "email": "datenschutz.at@crif.com",
+      "website": "https://www.crif.at",
+      "note": "Austria credit bureau"
+    },
+    {
+      "name": "AZ Direct Austria",
+      "email": "datenschutz@bertelsmann.at",
+      "website": "https://at.az-direct.com",
+      "note": "Austria address publisher"
+    },
+    {
+      "name": "SCHUFA",
+      "email": "datenschutz@schufa.de",
+      "website": "https://www.schufa.de",
+      "note": "Germany credit bureau"
+    },
+    {
+      "name": "Acxiom Deutschland",
+      "email": "datenschutz@acxiom.com",
+      "website": "https://www.acxiom.com",
+      "note": "EU marketing data"
+    },
+    {
+      "name": "AZ Direct Germany",
+      "email": "datenschutz@az-direct.com",
+      "website": "https://www.az-direct.com",
+      "note": "Germany address publisher"
+    },
+    {
+      "name": "Capaneo (Schober)",
+      "email": "datenschutz@capaneo.de",
+      "website": "https://capaneo.de",
+      "note": "Germany address publisher"
+    },
+    {
+      "name": "Deutsche Post Direkt",
+      "email": "datenschutz@postdirekt.de",
+      "website": "https://www.deutschepost.de",
+      "note": "Germany address matching"
+    },
+    {
+      "name": "LiveRamp Germany",
+      "email": "privacy.de@liveramp.com",
+      "website": "https://liveramp.com",
+      "note": "EU identity matching"
+    }
+  ],
+  "eu": [
+    {
+      "name": "LiveRamp",
+      "email": "privacy@liveramp.com",
+      "website": "https://liveramp.com",
+      "note": "EU identity matching"
+    },
+    {
+      "name": "Weborama",
+      "email": "privacy@weborama.com",
+      "website": "https://www.weborama.com",
+      "note": "EU ad-tech"
+    },
+    {
+      "name": "Numberly",
+      "email": "dpo@numberly.com",
+      "website": "https://numberly.com",
+      "note": "France ad-tech"
+    },
+    {
+      "name": "Altares (D&B France)",
+      "email": "dpo@altares.com",
+      "website": "https://www.altares.com",
+      "note": "France company data"
+    },
+    {
+      "name": "Black Tiger",
+      "email": "privacy@blacktiger.tech",
+      "website": "https://www.blacktiger.tech",
+      "note": "Belgium identity data"
+    },
+    {
+      "name": "ID5",
+      "email": "privacy@id5.io",
+      "website": "https://id5.io",
+      "note": "EU identity matching"
+    },
+    {
+      "name": "Equativ",
+      "email": "dpo@equativ.com",
+      "website": "https://equativ.com",
+      "note": "EU ad-tech"
+    },
+    {
+      "name": "Kaspr",
+      "email": "privacy@kaspr.io",
+      "website": "https://www.kaspr.io",
+      "note": "EU contact data"
+    },
+    {
+      "name": "LeadIQ",
+      "email": "privacy@leadiq.com",
+      "website": "https://www.leadiq.com",
+      "note": "EU contact data"
+    },
+    {
+      "name": "Kompass",
+      "email": "dpo@kompass.com",
+      "website": "https://www.kompass.com",
+      "note": "EU business data"
+    },
+    {
+      "name": "Dun & Bradstreet",
+      "email": "complianceofficer@dnb.com",
+      "website": "https://www.dnb.com",
+      "note": "Global business data"
+    }
+  ],
+  "uk": [
+    {
+      "name": "Data HQ",
+      "email": "info@datahq.co.uk",
+      "website": "https://datahq.co.uk",
+      "note": "UK marketing data"
+    },
+    {
+      "name": "Data Bubble",
+      "email": "info@databubble.co.uk",
+      "website": "https://databubble.co.uk",
+      "note": "UK marketing data"
+    },
+    {
+      "name": "Creditsafe UK",
+      "email": "help@creditsafeuk.com",
+      "website": "https://www.creditsafe.com",
+      "note": "UK credit bureau"
+    }
+  ]
+}

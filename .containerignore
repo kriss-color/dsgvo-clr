@@ -1,0 +1,11 @@
+.git
+.env
+*.pid
+logs
+__pycache__
+*.pyc
+state.json
+outbox
+*.eml
+profiles
+dsgvo-clr/profiles

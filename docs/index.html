@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>dsgvo.clr — 24/7 DSGVO-Broker-Cleaner</title>
+<meta name="description" content="Autonomer DSGVO-Datenbroker-Cleaner: 768 US-Broker, 23 EU/UK-Controller inkl. Österreich, Art.-17/21-Briefe, DSB-Eskalation. 100 % lokal, 0 €.">
+<style>
+:root{
+  --bg:#08090c; --panel:#11141b; --line:#232936; --fg:#e8ecf4; --muted:#93a0b5;
+  --accent:#ffb224; --ok:#3ddc84; --warn:#ff6b6b;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:rgba(8,9,12,.86);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;height:62px}
+.brand{font-weight:800;letter-spacing:-.02em;font-size:18px}
+.brand b{color:var(--accent)}
+.nav .sp{flex:1}
+.nav a.l{color:var(--muted);font-size:14px}
+.nav a.l:hover{color:var(--fg);text-decoration:none}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;font-weight:650;
+  border:1px solid var(--line);background:var(--panel);color:var(--fg)}
+.btn:hover{text-decoration:none;border-color:var(--accent)}
+.btn.p{background:var(--accent);color:#0a0a0a;border-color:var(--accent)}
+.btn.p:hover{filter:brightness(1.08);text-decoration:none}
+.hero{padding:76px 0 56px;border-bottom:1px solid var(--line)}
+.kicker{font:600 12px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:18px}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.05;margin:0 0 18px;letter-spacing:-.03em}
+h1 span{color:var(--muted)}
+.lede{font-size:19px;color:var(--muted);max-width:60ch;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:52px;
+  background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.stat{background:var(--panel);padding:18px}
+.stat b{display:block;font-size:26px;letter-spacing:-.02em}
+.stat i{font-style:normal;font-size:13px;color:var(--muted)}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(22px,3vw,30px);margin:0 0 12px;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0 0 32px;max-width:66ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 8px;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.card .ic{font:700 12px/1 var(--mono);color:var(--accent);letter-spacing:.12em;
+  display:block;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;font-size:13px;text-transform:uppercase;
+  letter-spacing:.06em}
+td.n{font-family:var(--mono);text-align:right}
+pre{background:#0c0f15;border:1px solid var(--line);border-radius:12px;padding:16px;
+  overflow:auto;font:13.5px/1.65 var(--mono);color:#cfd8e6;margin:0}
+pre b{color:var(--accent);font-weight:600}
+.note{border-left:3px solid var(--accent);padding:2px 0 2px 14px;color:var(--muted);
+  font-size:14.5px;margin:22px 0 0}
+footer{padding:44px 0 60px;color:var(--muted);font-size:14px}
+footer .f{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.pill{display:inline-block;font:600 11px/1 var(--mono);letter-spacing:.1em;
+  text-transform:uppercase;padding:5px 8px;border-radius:6px;
+  border:1px solid var(--line);color:var(--muted)}
+@media(max-width:720px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .nav a.l{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">dsgvo<b>.</b>clr</div>
+    <div class="sp"></div>
+    <a class="l" href="#features">Funktionen</a>
+    <a class="l" href="#coverage">Abdeckung</a>
+    <a class="l" href="#start">Start</a>
+    <a class="btn" href="https://skills-hub.ai/skills/dsgvo-clr">Skill laden</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">DSGVO · Art. 17 &amp; 21 · 24/7</div>
+    <h1>Deine Daten raus aus den Registern.<br><span>Automatisch. Jede Nacht.</span></h1>
+    <p class="lede">dsgvo.clr schreibt Lösch- und Widerspruchsschreiben, verschickt sie aus
+    deinem eigenen Postfach, liest und klassifiziert die Antworten und eskaliert
+    Weigerungen an die Datenschutzbehörde. Läuft detached auf deinem Rechner — nicht in einer Cloud.</p>
+    <div class="cta">
+      <a class="btn p" href="https://github.com/kriss-color/dsgvo-clr">Code ansehen</a>
+      <a class="btn" href="https://skills-hub.ai/skills/dsgvo-clr">Als Skill installieren</a>
+      <a class="btn" href="ANLEITUNG.md">Anleitung (15 Min.)</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>768</b><i>US-Broker in der Registry</i></div>
+      <div class="stat"><b>23</b><i>EU/UK-Controller, davon 3 in AT</i></div>
+      <div class="stat"><b>150</b><i>Mails raus + 150 rein / Tag</i></div>
+      <div class="stat"><b>0 €</b><i>keine API, kein Abo</i></div>
+    </div>
+  </div>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <h2>Was er wirklich tut</h2>
+    <p class="sub">Kein Tracker, kein Dashboard-Abo. Ein Daemon, der Briefe schreibt,
+    verschickt, Antworten sortiert und harte Fälle an die Behörde übergibt.</p>
+    <div class="grid">
+      <div class="card"><span class="ic">01 / GENERATE</span><h3>Briefe statt Formulare</h3>
+        <p>Art.-17-Löschung und Art.-21-Widerspruch, pro Broker ein eigenes Schreiben
+        mit Referenznummer — nachweisbar, nicht „abgehakt“.</p></div>
+      <div class="card"><span class="ic">02 / SEND</span><h3>Dein Postfach, deine Identität</h3>
+        <p>Versand über Atomic Mail (JMAP) oder Gmail SMTP mit App-Passwort.
+        Kein Dienstleister, der deine Daten zwischenspeichert.</p></div>
+      <div class="card"><span class="ic">03 / CLASSIFY</span><h3>Antworten werden gelesen</h3>
+        <p>done · no_record · acknowledged · refused · answered · wants_id ·
+        wants_details — und entsprechend beantwortet oder weitergereicht.</p></div>
+      <div class="card"><span class="ic">04 / ESCALATE</span><h3>DSB statt Diskussion</h3>
+        <p>Nach zweiter Weigerung: Final Notice mit 7 Tagen Frist, dann Beschwerde
+        nach Art. 77 DSGVO an die österreichische Datenschutzbehörde.</p></div>
+      <div class="card"><span class="ic">05 / CLEANUP</span><h3>Aufräumen ohne Beweisverlust</h3>
+        <p>Wöchentliche Löschung alter Broker-Post (7 Tage), private Mails unberührt,
+        Weigerungs-Mails bleiben als DSB-Beweis.</p></div>
+      <div class="card"><span class="ic">06 / LOCAL</span><h3>Nichts verlässt den Rechner</h3>
+        <p>Keine Cloud, keine Caps, kein Tracking. State liegt in
+        <span class="pill">$FDB_HOME</span>, Secrets nur mit <span class="pill">chmod 600</span>.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="coverage">
+  <div class="wrap">
+    <h2>Abdeckung</h2>
+    <p class="sub">Die Registry ist Faktenwissen, keine Schätzung: US-Register plus
+    europäische Controller, österreichische zuerst.</p>
+    <table>
+      <thead><tr><th>Region</th><th>Quelle</th><th class="n">Einträge</th></tr></thead>
+      <tbody>
+        <tr><td>US (CA / OR / TX + eigene)</td><td><span class="pill">brokers.json</span></td><td class="n">768</td></tr>
+        <tr><td>DACH — AT: KSV1870, CRIF Austria, AZ Direct</td><td><span class="pill">eu_brokers.json → dach</span></td><td class="n">9</td></tr>
+        <tr><td>EU (u. a. LiveRamp, Weborama, Numberly)</td><td><span class="pill">eu_brokers.json → eu</span></td><td class="n">11</td></tr>
+        <tr><td>UK (u. a. Data HQ, Creditsafe)</td><td><span class="pill">eu_brokers.json → uk</span></td><td class="n">3</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Österreichische Controller sind erste Klasse: Briefe auf Deutsch,
+    Eskalation an <b>dsb@dsb.gv.at</b>.</p>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <h2>In 15 Minuten live</h2>
+    <p class="sub">omp als Host, ein Skill, ein Postfach. Der Rest ist Konfiguration.</p>
+    <pre><span style="color:#6b7a90"># 1 · Skill laden</span>
+npx @skills-hub-ai/cli install <b>dsgvo-clr</b>
+
+<span style="color:#6b7a90"># 2 · Konfigurieren (Secrets nur hier, chmod 600)</span>
+cp .env.example .env
+cp profiles/example.env profiles/kriss.env
+$EDITOR profiles/kriss.env
+
+<span style="color:#6b7a90"># 3 · Trockenlauf: 5 Briefe erzeugen</span>
+python3 fuck_data_brokers.py setup
+python3 fuck_data_brokers.py auto --limit <b>5</b>
+
+<span style="color:#6b7a90"># 4 · 24/7 starten (detached, PPID 1)</span>
+./launch-detached.sh
+curl -s localhost:8000/status -H "x-api-key: $DSGVO_API_KEY"</pre>
+    <p class="note">Limits: <b>150</b> Mails raus, <b>150</b> Antworten rein pro Tag und
+    Profil. Am Limit pausiert der Agent bis 01:00 CET — keine Retry-Schleife,
+    kein Datenverlust.</p>
+  </div>
+</section>
+
+<section id="editions">
+  <div class="wrap">
+    <h2>Zwei Editionen, eine Engine</h2>
+    <p class="sub">Gleicher Code, gleiche Limits. Nur die Laufzeit unterscheidet sich.</p>
+    <div class="grid">
+      <div class="card"><span class="ic">EDITION 01</span><h3>dsgvo.clr — bare metal</h3>
+        <p>Daemon auf dem Host, <span class="pill">launch-detached.sh</span>,
+        State in <span class="pill">~/.dsgvo</span>. Für Rechner, die immer laufen.</p></div>
+      <div class="card"><span class="ic">EDITION 02</span><h3>dsgvo.clr — container</h3>
+        <p>Alpine 3.21, Docker/Podman, non-root uid 10001, Volume
+        <span class="pill">/data</span>, Healthcheck. Für NAS, Home-Server, K8s.</p></div>
+    </div>
+    <pre><span style="color:#6b7a90"># container edition</span>
+podman-compose -f compose.yaml up -d --build
+curl -s localhost:8000/status -H "x-api-key: $DSGVO_API_KEY"</pre>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap f">
+    <div>dsgvo.clr · MIT · <a href="https://github.com/kriss-color/dsgvo-clr">github.com/kriss-color/dsgvo-clr</a></div>
+    <div>Keine Rechtsberatung. Keine CAPTCHA-Umgehung. Keine ID-Uploads.</div>
+  </div>
+</footer>
+
+</body>
+</html>

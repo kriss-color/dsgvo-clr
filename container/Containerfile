@@ -1,0 +1,37 @@
+# dsgvo.clr — Alpine container edition (Docker / Podman)
+# Build context is the repository root, so the engine is shared with dsgvo-clr.
+FROM alpine:latest
+
+RUN apk add --no-cache python3 py3-pip ca-certificates tzdata wget \
+ && addgroup -g 10001 -S dsgvo \
+ && adduser -u 10001 -S -G dsgvo -h /app -s /sbin/nologin dsgvo
+
+WORKDIR /app
+
+COPY requirements.txt /app/requirements.txt
+RUN pip install --no-cache-dir --break-system-packages -r /app/requirements.txt
+
+COPY app.py autopilot.py fuck_data_brokers.py poller.py mcp_client.py \
+     session_keeper.py dsb_complaint.py cleanup_mail.py form_auto.py \
+     add_at_brokers.py add_eu_brokers.py add_eu_forms.py \
+     brokers.json eu_brokers.json /app/
+
+COPY container/entrypoint.sh /app/entrypoint.sh
+RUN chmod +x /app/entrypoint.sh \
+ && mkdir -p /data /state/atomicmail \
+ && chown -R dsgvo:dsgvo /app /data /state
+
+ENV FDB_HOME=/data \
+    PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    AUTO_LIMIT=25 \
+    TZ=Europe/Vienna
+
+EXPOSE 8000
+
+USER dsgvo
+
+HEALTHCHECK --interval=60s --timeout=5s --start-period=25s --retries=3 \
+    CMD wget -qO- "http://127.0.0.1:8000/status" >/dev/null 2>&1 || exit 1
+
+ENTRYPOINT ["/app/entrypoint.sh"]

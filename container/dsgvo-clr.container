@@ -1,0 +1,19 @@
+[Unit]
+Description=dsgvo.clr GDPR data-broker removal container
+After=network-online.target
+Wants=network-online.target
+
+[Container]
+Image=localhost/dsgvo-clr:latest
+ContainerName=dsgvo-clr
+PublishPort=127.0.0.1:8000:8000
+EnvironmentFile=/etc/dsgvo-clr.env
+Volume=/var/lib/dsgvo-clr:/data
+NoNewPrivileges=true
+
+[Service]
+Restart=always
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

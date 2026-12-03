@@ -1,0 +1,45 @@
+#!/sbin/openrc-run
+# dsgvo.clr container service for Alpine/OpenRC.
+# Install:  doas cp container/dsgvo-clr.initd /etc/init.d/dsgvo-clr
+#           doas chmod +x /etc/init.d/dsgvo-clr
+#           doas rc-update add dsgvo-clr default
+# Config:   /etc/conf.d/dsgvo-clr  (DSGVO_IMAGE, DSGVO_PORT, DSGVO_ENV_FILE)
+
+: "${DSGVO_IMAGE:=localhost/dsgvo-clr:latest}"
+: "${DSGVO_NAME:=dsgvo-clr}"
+: "${DSGVO_PORT:=8000}"
+: "${DSGVO_ENV_FILE:=/etc/dsgvo-clr.env}"
+: "${DSGVO_DATA:=/var/lib/dsgvo-clr}"
+
+name="dsgvo-clr"
+description="dsgvo.clr GDPR data-broker removal container"
+command="/usr/bin/podman"
+command_args="run --rm --name ${DSGVO_NAME} --restart no \
+  -p 127.0.0.1:${DSGVO_PORT}:8000 \
+  --env-file ${DSGVO_ENV_FILE} \
+  -v ${DSGVO_DATA}:/data \
+  ${DSGVO_IMAGE}"
+pidfile="/run/${DSGVO_NAME}.pid"
+
+depend() {
+	need net
+	after firewall
+}
+
+start() {
+	ebegin "Starting ${name}"
+	${command} ${command_args} >/var/log/${name}.log 2>&1 &
+	echo $! > "${pidfile}"
+	eend $?
+}
+
+stop() {
+	ebegin "Stopping ${name}"
+	${command} stop "${DSGVO_NAME}" >/dev/null 2>&1
+	rm -f "${pidfile}"
+	eend $?
+}
+
+status() {
+	${command} inspect --format '{{.State.Status}}' "${DSGVO_NAME}" 2>/dev/null || eend 1
+}
